@@ -1,0 +1,62 @@
+{
+  "id": "claude-lady-geek-dark",
+  "label": "Claude 大小姐 · Geek",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16141d",
+    "foreground": "#f2eae4",
+    "primary": "#e08658",
+    "primaryForeground": "#16141d",
+    "codeForeground": "#f3b896",
+    "sidebar": "#121018",
+    "card": "#1f1c29",
+    "homeGlow": "#e086582b",
+    "border": "#f2d5c41c",
+    "cardBorder": "#e0865833",
+    "link": "#f4b982",
+    "success": "#7dd3a8",
+    "warning": "#f6c667",
+    "error": "#f08090",
+    "sidebarStrong": "#0d0b12",
+    "cardStrong": "#272334",
+    "borderStrong": "#f2d5c430",
+    "cardBorderStrong": "#e0865854"
+  },
+  "syntax": {
+    "comment": "#8c7f99",
+    "punctuation": "#a89cb0",
+    "property": "#f4b982",
+    "deleted": "#f08090",
+    "inserted": "#7dd3a8",
+    "tag": "#e88d72",
+    "constant": "#f6c667",
+    "number": "#f6c667",
+    "string": "#9cd6a8",
+    "attrName": "#d4a5e8",
+    "builtin": "#8ac7e8",
+    "operator": "#e5a688",
+    "variable": "#f2eae4",
+    "attrValue": "#9cd6a8",
+    "keyword": "#e08658",
+    "function": "#8ac7e8",
+    "className": "#f7d488",
+    "regex": "#f29cb0"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/claude-lady-home.png",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/claude-lady-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/claude-lady-column.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}
